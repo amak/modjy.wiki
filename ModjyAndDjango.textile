@@ -1,0 +1,14 @@
+h1. Django and modjy.
+
+"Django":https://www.djangoproject.com/ is __the web framework for perfectionists with deadlines__ .
+
+Django is a WSGI compliant framework, and runs with modjy, thanks to the work of jython committer "Leo Soto":https://www.leosoto.com/ on the "Django on Jython project":https://code.google.com/p/django-jython/ .
+
+The following links contain information specific to running Django on jython using modjy.
+
+ # Django Project "Running django on jython":https://docs.djangoproject.com/en/1.8/howto/jython/
+
+h2. Django WAR packaging.
+
+The Django on Jython project includes a "WAR packaging tool":https://packages.python.org/django-jython/war-deployment.html which takes care of all of the details of making WARs from Django projects, including packaging the framework, dependencies, etc.
+
