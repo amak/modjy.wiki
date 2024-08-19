@@ -1,0 +1,5 @@
+h1. Obtaining modjy.
+
+If you are using jython 2.5, then you already have modjy, since modjy "was contributed to the jython project in March 2009":https://jython.xhaus.com/modjy-now-fully-integrated-into-jython/ .
+
+Although it was originally written for jython 2.1, modjy no longer supports jython 2.1; We recommend you upgrade to jython 2.5.
