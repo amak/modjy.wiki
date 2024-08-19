@@ -1,0 +1,13 @@
+h1. Pylons and modjy.
+
+"Pylons":https://www.pylonshq.com is a popular WSGI-compliant framework for python which runs on jython, thanks to the work of jython committer, "dunderboss":https://dunderboss.blogspot.com/2009/03/deploying-pylons-apps-to-java-servlet.html Philip Jenvey.
+
+These links give more information
+
+ # Pylons has documentation for running "Pylons on jython":https://pylonshq.com/docs/en/0.9.7/jython/ . 
+
+h2. Pylons WAR packaging.
+
+Pylons includes a dedicated WAR packaging tool called "snakefight":https://pypi.python.org/pypi/snakefight .
+
+For information about the file and directory hierarchy contained inside WAR files, and how they relate to modjy, see "modjy deployment":ModjyDeployment and "WAR files and modjy":ModjyWarPackaging.
