@@ -20,7 +20,7 @@ h2(#toc). How to use modjy
 * See the "modjy configuration":ModjyConfiguration page to read about the various configuration options available to you for configuring modjy
 * See the "modjy deployment":ModjyDeployment page to read about deploying modjy applications.
 * See the "loading applications":ModjyLocateCallables page to find out about the different mechanisms that modjy can use to locate and load WSGI callable objects
-* See the modjy and WAR files":ModjyWarPackaging page for information on packaging modjy applications in WAR files.
+* See the "modjy and WAR files":ModjyWarPackaging page for information on packaging modjy applications in WAR files.
 * See the "modjy trouble-shooting":ModjyTroubleShooting page for descriptions of problems and solutions.
 * See the "modjy and WSGI":ModjyWSGI page for a discussion of how modjy complies with the WSGI standard.
 * See the "modjy design":ModjyDesign page to read about how modjy is designed.
